@@ -87,3 +87,6 @@ The 19 standard-library tests cover counter transitions and saturation, delibera
 - [BOOM terminology](https://docs.boom-core.org/en/latest/sections/terminology.html): gshare and bimodal table definitions.
 
 [Matthew Li's engineering portfolio](https://matthew-li-portfolio.li-matthew01.chatgpt.site)
+
+See the [December 2026 reproduction](results/reproduction.md) for the
+rerun, output links, and the correlated and random-workload comparison.
