@@ -1,0 +1,49 @@
+workload,entries,warmup_branches,measured_branches,predictor,mispredictions,accuracy,hw_cycles,throughput_mpred_s,pred_crc32
+example_trace,4,0,144,Static not taken,108,0.25,145,124.42,0x575e0c19
+example_trace,4,0,144,One-bit BHT,60,0.583333,145,124.42,0x575e0c19
+example_trace,4,0,144,Two-bit BHT,49,0.659722,145,124.42,0x575e0c19
+example_trace,4,0,144,Gshare,41,0.715278,145,124.42,0x575e0c19
+example_trace,16,0,144,Static not taken,108,0.25,145,124.42,0x19d4475d
+example_trace,16,0,144,One-bit BHT,61,0.576389,145,124.42,0x19d4475d
+example_trace,16,0,144,Two-bit BHT,49,0.659722,145,124.42,0x19d4475d
+example_trace,16,0,144,Gshare,38,0.736111,145,124.42,0x19d4475d
+example_trace,64,0,144,Static not taken,108,0.25,145,124.42,0x4a5d859d
+example_trace,64,0,144,One-bit BHT,61,0.576389,145,124.42,0x4a5d859d
+example_trace,64,0,144,Two-bit BHT,49,0.659722,145,124.42,0x4a5d859d
+example_trace,64,0,144,Gshare,35,0.756944,145,124.42,0x4a5d859d
+example_trace,256,0,144,Static not taken,108,0.25,145,124.42,0xa565cc9d
+example_trace,256,0,144,One-bit BHT,61,0.576389,145,124.42,0xa565cc9d
+example_trace,256,0,144,Two-bit BHT,49,0.659722,145,124.42,0xa565cc9d
+example_trace,256,0,144,Gshare,41,0.715278,145,124.42,0xa565cc9d
+loop,64,256,3840,Static not taken,3720,0.03125,4097,125.25,0x0cc93b97
+loop,64,256,3840,One-bit BHT,240,0.9375,4097,125.25,0x0cc93b97
+loop,64,256,3840,Two-bit BHT,120,0.96875,4097,125.25,0x0cc93b97
+loop,64,256,3840,Gshare,120,0.96875,4097,125.25,0x0cc93b97
+alternating,64,256,3840,Static not taken,1920,0.5,4097,125.25,0x68c54ee0
+alternating,64,256,3840,One-bit BHT,3840,0.0,4097,125.25,0x68c54ee0
+alternating,64,256,3840,Two-bit BHT,1920,0.5,4097,125.25,0x68c54ee0
+alternating,64,256,3840,Gshare,0,1.0,4097,125.25,0x68c54ee0
+correlated,64,256,3840,Static not taken,1820,0.526042,4097,125.25,0x698e26f3
+correlated,64,256,3840,One-bit BHT,1864,0.514583,4097,125.25,0x698e26f3
+correlated,64,256,3840,Two-bit BHT,1902,0.504687,4097,125.25,0x698e26f3
+correlated,64,256,3840,Gshare,1002,0.739062,4097,125.25,0x698e26f3
+aliasing,64,256,3840,Static not taken,1920,0.5,4097,125.25,0x1e67dfe0
+aliasing,64,256,3840,One-bit BHT,0,1.0,4097,125.25,0x1e67dfe0
+aliasing,64,256,3840,Two-bit BHT,0,1.0,4097,125.25,0x1e67dfe0
+aliasing,64,256,3840,Gshare,0,1.0,4097,125.25,0x1e67dfe0
+random,64,256,3840,Static not taken,1879,0.510677,4097,125.25,0xc1224995
+random,64,256,3840,One-bit BHT,1874,0.511979,4097,125.25,0xc1224995
+random,64,256,3840,Two-bit BHT,1918,0.500521,4097,125.25,0xc1224995
+random,64,256,3840,Gshare,1975,0.485677,4097,125.25,0xc1224995
+aliasing_sweep,4,256,3840,Static not taken,1920,0.5,4097,125.25,0x2be2c540
+aliasing_sweep,4,256,3840,One-bit BHT,3840,0.0,4097,125.25,0x2be2c540
+aliasing_sweep,4,256,3840,Two-bit BHT,3840,0.0,4097,125.25,0x2be2c540
+aliasing_sweep,4,256,3840,Gshare,0,1.0,4097,125.25,0x2be2c540
+aliasing_sweep,16,256,3840,Static not taken,1920,0.5,4097,125.25,0x2be2c540
+aliasing_sweep,16,256,3840,One-bit BHT,3840,0.0,4097,125.25,0x2be2c540
+aliasing_sweep,16,256,3840,Two-bit BHT,3840,0.0,4097,125.25,0x2be2c540
+aliasing_sweep,16,256,3840,Gshare,0,1.0,4097,125.25,0x2be2c540
+aliasing_sweep,256,256,3840,Static not taken,1920,0.5,4097,125.25,0x1e67dfe0
+aliasing_sweep,256,256,3840,One-bit BHT,0,1.0,4097,125.25,0x1e67dfe0
+aliasing_sweep,256,256,3840,Two-bit BHT,0,1.0,4097,125.25,0x1e67dfe0
+aliasing_sweep,256,256,3840,Gshare,0,1.0,4097,125.25,0x1e67dfe0

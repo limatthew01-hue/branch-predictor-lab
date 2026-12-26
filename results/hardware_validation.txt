@@ -1,0 +1,25 @@
+Project:   branch-predictor-lab (xc7z020clg400-1)
+Toolchain: openXC7 (yosys + nextpnr-xilinx + prjxray) + openFPGALoader + OpenOCD
+Bitstream: bp_top.bit (sha256=b9569e808aeb2ed2f7816db053f1ca80a1c479e6c96fd6a7ea8ef64abb813e1b)
+Timestamp: 2026-12-26T03:36:36.159771+00:00
+Program:   5.824s (openFPGALoader -b zybo_z7_20)
+
+[PASS] fw_id: expected=0x5A425031 actual=0x5A425031
+[PASS] fw_version: expected=0x00010000 actual=0x00010000
+[PASS] sysclk_frequency_mhz: expected=125.0 +/- 1.5 actual=125.283 MHz
+[PASS] boot_bist: expected=0x14 actual=0x00000017
+[PASS] example_trace_N4: expected=m=144,(108,60,49,41),crc=0x575e0c19 actual=m=144,(108,60,49,41),crc=0x575e0c19,cyc=145 (124.4 Mpred/s)
+[PASS] example_trace_N16: expected=m=144,(108,61,49,38),crc=0x19d4475d actual=m=144,(108,61,49,38),crc=0x19d4475d,cyc=145 (124.4 Mpred/s)
+[PASS] example_trace_N64: expected=m=144,(108,61,49,35),crc=0x4a5d859d actual=m=144,(108,61,49,35),crc=0x4a5d859d,cyc=145 (124.4 Mpred/s)
+[PASS] example_trace_N256: expected=m=144,(108,61,49,41),crc=0xa565cc9d actual=m=144,(108,61,49,41),crc=0xa565cc9d,cyc=145 (124.4 Mpred/s)
+[PASS] loop_N64: expected=m=3840,(3720,240,120,120),crc=0x0cc93b97 actual=m=3840,(3720,240,120,120),crc=0x0cc93b97,cyc=4097 (125.3 Mpred/s)
+[PASS] alternating_N64: expected=m=3840,(1920,3840,1920,0),crc=0x68c54ee0 actual=m=3840,(1920,3840,1920,0),crc=0x68c54ee0,cyc=4097 (125.3 Mpred/s)
+[PASS] correlated_N64: expected=m=3840,(1820,1864,1902,1002),crc=0x698e26f3 actual=m=3840,(1820,1864,1902,1002),crc=0x698e26f3,cyc=4097 (125.3 Mpred/s)
+[PASS] aliasing_N64: expected=m=3840,(1920,0,0,0),crc=0x1e67dfe0 actual=m=3840,(1920,0,0,0),crc=0x1e67dfe0,cyc=4097 (125.3 Mpred/s)
+[PASS] random_N64: expected=m=3840,(1879,1874,1918,1975),crc=0xc1224995 actual=m=3840,(1879,1874,1918,1975),crc=0xc1224995,cyc=4097 (125.3 Mpred/s)
+[PASS] aliasing_sweep_N4: expected=m=3840,(1920,3840,3840,0),crc=0x2be2c540 actual=m=3840,(1920,3840,3840,0),crc=0x2be2c540,cyc=4097 (125.3 Mpred/s)
+[PASS] aliasing_sweep_N16: expected=m=3840,(1920,3840,3840,0),crc=0x2be2c540 actual=m=3840,(1920,3840,3840,0),crc=0x2be2c540,cyc=4097 (125.3 Mpred/s)
+[PASS] aliasing_sweep_N256: expected=m=3840,(1920,0,0,0),crc=0x1e67dfe0 actual=m=3840,(1920,0,0,0),crc=0x1e67dfe0,cyc=4097 (125.3 Mpred/s)
+
+SUMMARY: 16/16 hardware checks passed (sysclk=125.2828 MHz)
+NOTE: Physical FPGA hardware validation executing 4 parallel predictors on BRAM-stored traces at 1 branch/clock (~125 MHz); mispredictions and per-branch CRC-32 match Python reference src/predictors.py bit-for-bit.

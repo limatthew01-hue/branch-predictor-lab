@@ -1,0 +1,128 @@
+{
+  "project": "branch-predictor-lab",
+  "device": "xc7z020clg400-1",
+  "toolchain": "openXC7 (yosys + nextpnr-xilinx + prjxray) + openFPGALoader + OpenOCD",
+  "timestamp_utc": "2026-12-26T03:36:36.159771+00:00",
+  "all_passed": true,
+  "summary": {
+    "passed": 16,
+    "total": 16,
+    "measured_sysclk_mhz": 125.2828,
+    "hw_cases_verified": 12,
+    "note": "Physical FPGA hardware validation executing 4 parallel predictors on BRAM-stored traces at 1 branch/clock (~125 MHz); mispredictions and per-branch CRC-32 match Python reference src/predictors.py bit-for-bit."
+  },
+  "checks": [
+    {
+      "name": "fw_id",
+      "passed": true,
+      "expected": "0x5A425031",
+      "actual": "0x5A425031",
+      "unit": ""
+    },
+    {
+      "name": "fw_version",
+      "passed": true,
+      "expected": "0x00010000",
+      "actual": "0x00010000",
+      "unit": ""
+    },
+    {
+      "name": "sysclk_frequency_mhz",
+      "passed": true,
+      "expected": "125.0 +/- 1.5",
+      "actual": 125.283,
+      "unit": "MHz"
+    },
+    {
+      "name": "boot_bist",
+      "passed": true,
+      "expected": "0x14",
+      "actual": "0x00000017",
+      "unit": ""
+    },
+    {
+      "name": "example_trace_N4",
+      "passed": true,
+      "expected": "m=144,(108,60,49,41),crc=0x575e0c19",
+      "actual": "m=144,(108,60,49,41),crc=0x575e0c19,cyc=145 (124.4 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "example_trace_N16",
+      "passed": true,
+      "expected": "m=144,(108,61,49,38),crc=0x19d4475d",
+      "actual": "m=144,(108,61,49,38),crc=0x19d4475d,cyc=145 (124.4 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "example_trace_N64",
+      "passed": true,
+      "expected": "m=144,(108,61,49,35),crc=0x4a5d859d",
+      "actual": "m=144,(108,61,49,35),crc=0x4a5d859d,cyc=145 (124.4 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "example_trace_N256",
+      "passed": true,
+      "expected": "m=144,(108,61,49,41),crc=0xa565cc9d",
+      "actual": "m=144,(108,61,49,41),crc=0xa565cc9d,cyc=145 (124.4 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "loop_N64",
+      "passed": true,
+      "expected": "m=3840,(3720,240,120,120),crc=0x0cc93b97",
+      "actual": "m=3840,(3720,240,120,120),crc=0x0cc93b97,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "alternating_N64",
+      "passed": true,
+      "expected": "m=3840,(1920,3840,1920,0),crc=0x68c54ee0",
+      "actual": "m=3840,(1920,3840,1920,0),crc=0x68c54ee0,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "correlated_N64",
+      "passed": true,
+      "expected": "m=3840,(1820,1864,1902,1002),crc=0x698e26f3",
+      "actual": "m=3840,(1820,1864,1902,1002),crc=0x698e26f3,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "aliasing_N64",
+      "passed": true,
+      "expected": "m=3840,(1920,0,0,0),crc=0x1e67dfe0",
+      "actual": "m=3840,(1920,0,0,0),crc=0x1e67dfe0,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "random_N64",
+      "passed": true,
+      "expected": "m=3840,(1879,1874,1918,1975),crc=0xc1224995",
+      "actual": "m=3840,(1879,1874,1918,1975),crc=0xc1224995,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "aliasing_sweep_N4",
+      "passed": true,
+      "expected": "m=3840,(1920,3840,3840,0),crc=0x2be2c540",
+      "actual": "m=3840,(1920,3840,3840,0),crc=0x2be2c540,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "aliasing_sweep_N16",
+      "passed": true,
+      "expected": "m=3840,(1920,3840,3840,0),crc=0x2be2c540",
+      "actual": "m=3840,(1920,3840,3840,0),crc=0x2be2c540,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    },
+    {
+      "name": "aliasing_sweep_N256",
+      "passed": true,
+      "expected": "m=3840,(1920,0,0,0),crc=0x1e67dfe0",
+      "actual": "m=3840,(1920,0,0,0),crc=0x1e67dfe0,cyc=4097 (125.3 Mpred/s)",
+      "unit": ""
+    }
+  ]
+}

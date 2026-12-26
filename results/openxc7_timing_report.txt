@@ -1,0 +1,114 @@
+Info: Device utilisation:
+Info: 	          SLICE_LUTX:    1675/  53200     3%
+Info: 	           SLICE_FFX:     898/ 106400     0%
+Info: 	              CARRY4:     105/  13300     0%
+Info: 	               HARD0:       0/    992     0%
+Info: 	             DSP48E1:       0/    220     0%
+Info: 	                 PAD:      12/    125     9%
+Info: 	       IOB33M_OUTBUF:       0/     60     0%
+Info: 	       IOB33S_OUTBUF:       0/     61     0%
+Info: 	        IOB33_OUTBUF:       4/    125     3%
+Info: 	     IOB33M_INBUF_EN:       0/     60     0%
+Info: 	     IOB33S_INBUF_EN:       0/     61     0%
+Info: 	      IOB33_INBUF_EN:       8/    125     6%
+Info: 	IOB33M_TERM_OVERRIDE:       0/     60     0%
+Info: 	IOB33S_TERM_OVERRIDE:       0/     61     0%
+Info: 	 IOB33_TERM_OVERRIDE:       0/    125     0%
+Info: 	       PULL_OR_KEEP1:       0/    246     0%
+Info: 	            IDELAYE2:       0/    200     0%
+Info: 	        OLOGICE3_TFF:       0/    125     0%
+Info: 	      OLOGICE3_OUTFF:       0/    125     0%
+Info: 	       OLOGICE3_MISR:       0/    125     0%
+Info: 	           OSERDESE2:       0/    125     0%
+Info: 	        ILOGICE3_IFF:       0/    125     0%
+Info: 	ILOGICE3_ZHOLD_DELAY:       0/    125     0%
+Info: 	           ISERDESE2:       0/    125     0%
+Info: 	               BUFIO:       0/     16     0%
+Info: 	            BUFGCTRL:       2/     32     6%
+Info: 	                 PS7:       0/      1     0%
+Info: 	               BSCAN:       1/      4    25%
+Info: 	            DCIRESET:       0/      1     0%
+
+--- Post-Route Static Timing Analysis ---
+
+Info: Critical path report for clock 'u_jtag.bscan_tck' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.35  0.35 Source $auto$ff.cc:337:slice$10417.Q
+Info:    routing  1.17  1.52 Net u_jtag.dr_shift[13] (162,58) -> (163,61)
+Info:                          Sink $auto$xilinx_dffopt.cc:341:execute$73740.A5
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/repos/branch-predictor-lab/rtl/jtag_reg_bridge.v:107.16-107.24
+Info:      logic  0.12  1.65 Source $auto$xilinx_dffopt.cc:341:execute$73740.O6
+Info:    routing  0.02  1.67 Net $auto$xilinx_dffopt.cc:347:execute$73741 (163,61) -> (163,61)
+Info:                          Sink $auto$ff.cc:337:slice$10416.D
+Info:      setup  0.10  1.77 Source $auto$ff.cc:337:slice$10416.D
+Info: 0.57 ns logic, 1.19 ns routing
+
+Info: Critical path report for clock 'u_core.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.35  0.35 Source $auto$ff.cc:337:slice$12370.Q
+Info:    routing  0.65  1.00 Net por_pipe[3] (163,69) -> (163,69)
+Info:                          Sink $auto$abc_ops_reintegrate.cc:772:reintegrate$72530.A1
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/repos/branch-predictor-lab/rtl/bp_top.v:13.15-13.23
+Info:      logic  0.12  1.12 Source $auto$abc_ops_reintegrate.cc:772:reintegrate$72530.O6
+Info:    routing  1.66  2.78 Net $techmap72627$abc$72388$lut$aiger$o1802.A[1] (163,69) -> (173,62)
+Info:                          Sink $auto$abc_ops_reintegrate.cc:772:reintegrate$72529.A1
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/.env-x64/bin/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.12  2.90 Source $auto$abc_ops_reintegrate.cc:772:reintegrate$72529.O6
+Info:    routing  0.83  3.73 Net $techmap73108$auto$abc_ops_reintegrate.cc:772:reintegrate$72528.A[1] (173,62) -> (172,55)
+Info:                          Sink $auto$abc_ops_reintegrate.cc:772:reintegrate$72525.A2
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/.env-x64/bin/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.15  3.88 Source $auto$abc_ops_reintegrate.cc:772:reintegrate$72525.O5
+Info:    routing  0.80  4.68 Net $techmap73153$abc$72388$lut$aiger$o1788.A[1] (172,55) -> (172,54)
+Info:                          Sink $abc$72388$lut$aiger$o1788.A4
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/.env-x64/bin/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.12  4.81 Source $abc$72388$lut$aiger$o1788.O6
+Info:    routing  0.87  5.68 Net $techmap73154$abc$72388$lut$aiger$o1787.A[1] (172,54) -> (172,54)
+Info:                          Sink $abc$72388$lut$aiger$o1787.A3
+Info:                          Defined in:
+Info:                               /Users/matthewli/.gemini/antigravity/scratch/zybo-z7-hardware-lab/.env-x64/bin/../share/yosys/xilinx/lut_map.v:30.21-30.22
+Info:      logic  0.15  5.83 Source $abc$72388$lut$aiger$o1787.O5
+Info:    routing  0.80  6.63 Net $abc$72388$aiger$o1787 (172,54) -> (172,54)
+Info:                          Sink $auto$ff.cc:337:slice$10252.SR
+Info:      setup  0.10  6.73 Source $auto$ff.cc:337:slice$10252.SR
+Info: 1.12 ns logic, 5.60 ns routing
+
+Info: Max frequency for clock 'u_jtag.bscan_tck': 566.25 MHz (PASS at 10.00 MHz)
+Info: Max frequency for clock       'u_core.clk': 148.61 MHz (PASS at 125.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 36 endpoint(s)
+Info:          + represents [1,36) endpoint(s)
+Info: [  1271,   6154) |************************************************************ 
+Info: [  6154,  11037) |********+
+Info: [ 11037,  15920) | 
+Info: [ 15920,  20803) | 
+Info: [ 20803,  25686) | 
+Info: [ 25686,  30569) | 
+Info: [ 30569,  35452) | 
+Info: [ 35452,  40335) | 
+Info: [ 40335,  45218) | 
+Info: [ 45218,  50101) | 
+Info: [ 50101,  54984) | 
+Info: [ 54984,  59867) | 
+Info: [ 59867,  64750) | 
+Info: [ 64750,  69633) | 
+Info: [ 69633,  74516) | 
+Info: [ 74516,  79399) | 
+Info: [ 79399,  84282) | 
+Info: [ 84282,  89165) | 
+Info: [ 89165,  94048) | 
+Info: [ 94048,  98931) |*+
+Info: Running post-routing legalisation...
+Info:     3567 permuted LUT inputs re-bound to the identity pip of their physical pin (0 without one, 0 sharing one, 0 held by another net)
+Info: Timing after re-mapping permuted LUT inputs:
+
+Info: Max frequency for clock 'u_jtag.bscan_tck': 566.25 MHz (PASS at 10.00 MHz)
+Info: Max frequency for clock       'u_core.clk': 148.61 MHz (PASS at 125.00 MHz)
+
+Info: Program finished normally.
